@@ -11905,3 +11905,50 @@
   doi       = "10.1038/s43018-026-01252-w",
   language  = "en"
 }
+
+@ARTICLE{Young2024-wb,
+  title     = "Differential transcript usage analysis incorporating
+               quantification uncertainty via compositional measurement error
+               regression modeling",
+  author    = "Young, Amber M and Van Buren, Scott and Rashid, Naim U",
+  journal   = "Biostatistics (Oxford, England)",
+  publisher = "Oxford Academic",
+  volume    =  25,
+  number    =  2,
+  pages     = "559--576",
+  abstract  = "Differential transcript usage (DTU) occurs when the relative
+               expression of multiple transcripts arising from the same gene
+               changes between different conditions. Existing approaches to
+               detect DTU often rely on computational procedures that can have
+               speed and scalability issues as the number of samples increases.
+               Here we propose a new method, CompDTU, that uses compositional
+               regression to model the relative abundance proportions of each
+               transcript that are of interest in DTU analyses. This procedure
+               leverages fast matrix-based computations that make it ideally
+               suited for DTU analysis with larger sample sizes. This method
+               also allows for the testing of and adjustment for multiple
+               categorical or continuous covariates. Additionally, many existing
+               approaches for DTU ignore quantification uncertainty in the
+               expression estimates for each transcript in RNA-seq data. We
+               extend our CompDTU method to incorporate quantification
+               uncertainty leveraging common output from RNA-seq expression
+               quantification tool in a novel method CompDTUme. Through several
+               power analyses, we show that CompDTU has excellent sensitivity
+               and reduces false positive results relative to existing methods.
+               Additionally, CompDTUme results in further improvements in
+               performance over CompDTU with sufficient sample size for genes
+               with high levels of quantification uncertainty, while also
+               maintaining favorable speed and scalability. We motivate our
+               methods using data from the Cancer Genome Atlas Breast Invasive
+               Carcinoma data set, specifically using RNA-seq data from primary
+               tumors for 740 patients with breast cancer. We show greatly
+               reduced computation time from our new methods as well as the
+               ability to detect several novel genes with significant DTU across
+               different breast cancer subtypes.",
+  month     =  "15~" # apr,
+  year      =  2024,
+  keywords  = "Differential transcript usage; Measurement error; Quantification
+               uncertainty; RNA-Seq",
+  doi       = "10.1093/biostatistics/kxad008",
+  language  = "en"
+}
